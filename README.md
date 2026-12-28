@@ -56,13 +56,12 @@ Bu proje şunlarla inşa edilmiştir:
 
 ## Bu projeyi nasıl deploy edebilirim?
 
-Projeyi deploy etmek için:
+`main` dalına gönderilen her değişiklik GitHub Actions tarafından otomatik olarak derlenip GitHub Pages'e dağıtılır. Yayını Actions sekmesindeki **Deploy** iş akışından takip edebilirsiniz.
 
 ```sh
-# Production build oluşturun
+# İsteğe bağlı: production build'i yerel olarak doğrulayın
+npm ci
 npm run build
-
-# Build edilen dosyaları sunucunuza yükleyin
 ```
 
 ## Özellikler
